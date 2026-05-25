@@ -1,0 +1,23 @@
+{
+  "name": "commnet-pm-backend",
+  "version": "1.0.0",
+  "description": "Express.js middle-tier server for Commnet PM",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --use-system-ca server.js",
+    "dev": "nodemon --exec \"node --use-system-ca\" server.js",
+    "check": "node --check server.js && node --check validation.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "author": "Antigravity Agent",
+  "license": "ISC"
+}
+
